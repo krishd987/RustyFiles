@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- RustyFiles, small sizes: solid shapes on a 32 px grid -->
+  <path d="M4 6 H12 L14 8 H27 Q29 8 29 10 V25 Q29 27 27 27 H5 Q3 27 3 25 V7 Q3 6 4 6 Z" fill="#0A5952"/>
+  <path d="M3 13 Q3 11 5 11 H27 Q29 11 29 13 V25 Q29 27 27 27 H5 Q3 27 3 25 Z" fill="#11897F"/>
+  <circle cx="10" cy="19" r="3" fill="#F59E0B"/>
+  <circle cx="16" cy="19" r="3" fill="#EC4899"/>
+  <circle cx="22" cy="19" r="3" fill="#60A5FA"/>
+</svg>

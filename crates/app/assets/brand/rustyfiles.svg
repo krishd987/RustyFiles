@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- RustyFiles: a folder holding three paint swatches, for a file explorer you can make your own -->
+  <defs>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E7C74"/>
+      <stop offset="1" stop-color="#0A5952"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#16A394"/>
+      <stop offset="1" stop-color="#0B6E66"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 48 H98 Q106 48 111 55 L120 68 H210 Q228 68 228 86 V196 Q228 214 210 214 H46 Q28 214 28 196 V60 Q28 48 40 48 Z" fill="url(#back)"/>
+  <path d="M28 98 Q28 84 42 84 H214 Q228 84 228 98 V196 Q228 214 210 214 H46 Q28 214 28 196 Z" fill="url(#front)"/>
+  <path d="M42 84 H214 Q228 84 228 98 V112 H28 V98 Q28 84 42 84 Z" fill="url(#shine)"/>
+  <circle cx="86" cy="154" r="22" fill="#F59E0B" stroke="#FFFFFF" stroke-width="6"/>
+  <circle cx="128" cy="154" r="22" fill="#EC4899" stroke="#FFFFFF" stroke-width="6"/>
+  <circle cx="170" cy="154" r="22" fill="#60A5FA" stroke="#FFFFFF" stroke-width="6"/>
+</svg>

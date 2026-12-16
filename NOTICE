@@ -1,0 +1,15 @@
+Arke
+Copyright (C) 2026 Koimsurai
+
+This program is free software: you can redistribute it and/or modify it under the terms of the
+GNU Affero General Public License, version 3 only, as published by the Free Software Foundation.
+See LICENSE for the full text.
+
+If you distribute a modified version, keep this notice and state that you changed it, as section 5
+of the license requires.
+
+RustyFiles
+Modified version of Arke, changed in 2026 by krishd987: renamed to RustyFiles (its own name, logo,
+settings folder and single-instance identity), and added color schemes, a theme editor with theme
+file import and export, a corner style and an animation speed setting. Distributed under the same
+license (GNU AGPL-3.0 only).
